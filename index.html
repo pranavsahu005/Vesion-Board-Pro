@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Board 2025 - Unified Creative Intelligence Workspace</title>
+    <meta name="description" content="Unified Creative Intelligence Workspace - Vision Board, Mind Map, Life Planner, Memory Journal, Developer Diagram Tool">
+    <meta name="keywords" content="vision board, mind map, life planner, habit tracker, creative workspace, flow map, memory journal, developer tools">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Phase 2 Core Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/idb@7/build/umd.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/roughjs@4.5.2/dist/rough.umd.js"></script>
+    
+    <script>
+        // Debug idb loading
+        console.log('Checking idb status...');
+        if (typeof idb === 'undefined') {
+            console.warn('idb not immediately available, waiting for script load...');
+        } else {
+            console.log('idb detected immediately.');
+        }
+    </script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <link href="styles/main.css" rel="stylesheet">
+    <link href="styles/toolbar.css" rel="stylesheet">
+    <link href="styles/canvas.css" rel="stylesheet">
+    <link href="styles/themes.css" rel="stylesheet">
+    <link href="styles/panels.css" rel="stylesheet">
+    <link href="styles/cards.css" rel="stylesheet">
+    <link href="styles/animations.css" rel="stylesheet">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="utils/storageHelpers.js"></script>
+    <script type="text/babel" src="utils/connectorHelpers.js"></script>
+    <script type="text/babel" src="utils/fabricHelpers.js"></script>
+    <script type="text/babel" src="utils/canvasHelpers.js"></script>
+    <script type="text/babel" src="utils/persistence.js"></script>
+    <script type="text/babel" src="utils/smartNodes.js"></script>
+    <script type="text/babel" src="components/BoardGallery.js"></script>
+    <script type="text/babel" src="components/NodePanel.js"></script>
+    <script type="text/babel" src="components/MemoryCard.js"></script>
+    <script type="text/babel" src="components/ModeToggle.js"></script>
+    <script type="text/babel" src="components/Minimap.js"></script>
+    <script type="text/babel" src="components/ZoomControls.js"></script>
+    <script type="text/babel" src="components/HabitTracker.js"></script>
+    <script type="text/babel" src="components/DailyPlanner.js"></script>
+    <script type="text/babel" src="components/SmartNode.js"></script>
+    <script type="text/babel" src="components/ConnectionLine.js"></script>
+    <script type="text/babel" src="components/FloatingToolbar.js"></script>
+    <script type="text/babel" src="components/Canvas.js"></script>
+    <script type="text/babel" src="components/TextTool.js"></script>
+    <script type="text/babel" src="components/ColorPicker.js"></script>
+    <script type="text/babel" src="components/DrawingTool.js"></script>
+    <script type="text/babel" src="components/BackgroundPicker.js"></script>
+    <script type="text/babel" src="components/MediaLibrary.js"></script>
+    <script type="text/babel" src="components/ShapeTool.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>

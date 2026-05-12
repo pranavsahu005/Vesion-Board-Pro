@@ -1,0 +1,22 @@
+{
+  "name": "vesion-board-mind-map",
+  "version": "1.0.0",
+  "description": "Unified Creative Intelligence Workspace - Vision Board, Mind Map, Life Planner",
+  "main": "app.js",
+  "scripts": {
+    "dev": "npm start",
+    "start": "http-server . -p 8080 -o",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": [
+    "vision-board",
+    "mind-map",
+    "life-planner"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
